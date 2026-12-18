@@ -1,0 +1,22 @@
+# Ignore everything by default in the Local Sites WordPress folder
+*
+
+# Keep repository metadata and docs
+!.gitignore
+!README.md
+
+# Un-ignore path to custom theme and custom plugin
+!app/
+!app/public/
+!app/public/wp-content/
+!app/public/wp-content/themes/
+!app/public/wp-content/themes/pix0ra/
+!app/public/wp-content/themes/pix0ra/**
+
+!app/public/wp-content/plugins/
+!app/public/wp-content/plugins/pix0ra-dolibarr/
+!app/public/wp-content/plugins/pix0ra-dolibarr/**
+
+# Ignore OS / editor noise
+.DS_Store
+Thumbs.db
